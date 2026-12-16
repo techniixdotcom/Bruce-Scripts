@@ -2,11 +2,6 @@
 
 All‑in‑one Bruce device firmware scripts: RFID, NFC, IR, Sub‑GHz & more.
 
-## About
-
-This repository is a **collection of Bruce firmware scripts** for the community, shared by THE SIN OF SLOTH.  
-It is intended for personal, educational, and testing purposes only.
-
 ## Features
 
 - Collection of Bruce firmware scripts
