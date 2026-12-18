@@ -1,4 +1,4 @@
-# Bruce Scripts Heaven
+# Bruce Scripts
 
 All‑in‑one Bruce device firmware scripts: RFID, NFC, IR, Sub‑GHz & more.
 
